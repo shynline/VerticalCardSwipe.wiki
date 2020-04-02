@@ -11,7 +11,8 @@ You need an adapter extending `VerticalCardAdapter<T, V>`.
 It looks like this:
 
 ```
-class SpecialAdapter(private val context: Context) : VerticalCardAdapter<ItemModelView, ViewHolder>() {
+class SpecialAdapter(private val context: Context) :
+                      VerticalCardAdapter<ItemModelView, ViewHolder>() {
 
     override fun createItemView(parent: ViewGroup): View {
         return LayoutInflater.from(parent.context).inflate(R.layout.pagercell, parent, false)
