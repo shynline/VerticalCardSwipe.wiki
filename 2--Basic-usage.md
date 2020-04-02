@@ -6,7 +6,7 @@ You need an adapter extending `VerticalCardAdapter<T, V>`.
 
 -`T` is the class representing your data model
 
--`V` is the ViewHolder class
+-`V` is the ViewHolder class extending RecyclerView's ViewHolder
 
 It looks like this:
 
