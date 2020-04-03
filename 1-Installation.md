@@ -28,10 +28,10 @@ and then, add the dependency to your module's build.gradle.kts (or build.gradle)
 
 ```
 // build.gradle.kts
-implementation("com.github.shynline:VerticalCardSwipe:0.0.5")
+implementation("com.github.shynline:VerticalCardSwipe:0.1.0")
 ```
 or
 ```
 // build.gradle
-implementation 'com.github.shynline:VerticalCardSwipe:0.0.5'
+implementation 'com.github.shynline:VerticalCardSwipe:0.1.0'
 ```
